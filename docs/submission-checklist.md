@@ -1,0 +1,12 @@
+# Submission checklist
+- [ ] Extract, launch and personally try both roles (use fictional accounts only).
+- [ ] Read and understand the source, decision log, and limitations; make any genuine revisions and note them.
+- [ ] Run API tests, optionally run browser smoke test, and optionally test your own Gemini key (keep it private).
+- [ ] Upload source to a GitHub repository; exclude SQLite databases, .env files, credentials, virtualenv and node_modules. Build frontend on reviewer machine with README steps.
+- [ ] Verify repository visibility (public or specifically granted).
+- [ ] Upload one-page PDF and optional supporting notes to viewer-accessible folder.
+- [ ] Record actual walkthrough and upload; verify playback without signing in.
+- [ ] Share the relevant AI conversation(s) or working material. Remove personal details. Review access.
+- [ ] Form: “AI conversations or relevant working material” → folder or shared transcript plus PDF/repo.
+- [ ] Form: “Assignment walkthrough link” → actual video link.
+- [ ] Include CV and confirm all links are accessible.

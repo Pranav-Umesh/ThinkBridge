@@ -1,0 +1,24 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_access_control (test_workflow.Workflow.test_access_control) ... ok
+test_auth_and_csrf (test_workflow.Workflow.test_auth_and_csrf) ... ok
+test_complete_two_role_workflow (test_workflow.Workflow.test_complete_two_role_workflow) ... ok
+test_delete_and_cascade (test_workflow.Workflow.test_delete_and_cascade) ... ok
+test_gemini_selection_and_rejection (test_workflow.Workflow.test_gemini_selection_and_rejection) ... ok
+test_invitation_one_claim (test_workflow.Workflow.test_invitation_one_claim) ... ok
+test_local_adaptation (test_workflow.Workflow.test_local_adaptation) ... ok
+test_structured_only (test_workflow.Workflow.test_structured_only) ... ok
+test_validation_and_proxy_limit (test_workflow.Workflow.test_validation_and_proxy_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.665s
+
+OK
+PASS: browser registration, separate sessions, invite, baseline, 3 reflections, follow-up, coach aggregate privacy, intent audit, synthetic metrics, blinded export and separate key, mobile overflow, sign-out/sign-in, persisted progress; no page errors.
+
+Environment: Python 3.12.16; FastAPI 0.141.1; Uvicorn 0.52.1; httpx 0.28.1; Pydantic 2.13.4; Node 24.24.0; npm 11.21.3; Vite 6.4.6; Playwright 1.62.0.
+Production frontend build: PASS (28 modules; compiled JS/CSS served by FastAPI).
+Browser test: actual headless Chromium via @sparticuz/chromium, local Uvicorn, two isolated browser contexts. Fictional fixture inputs only. Initial system Chromium executable was missing and Playwright CDN download returned 403; alternate Chromium obtained from npm and test rerun successfully. Initial separate-process local server connectivity failed; starting the isolated server in the same test command resolved it.
+All 9 API cases passed; 1 end-to-end browser smoke passed. Provider HTTP responses were mocked; no actual Gemini account/network call. No participant research or real reasoning-quality validation was performed. The Starlette test-client deprecation warning did not prevent test execution.
+
+Subsequent manual validation reported by the applicant: coach and learner workflows completed locally using AI-assisted sample responses. Both coverage scores were 5/5, change 0. A live-key attempt triggered fallback. No independent learner trial or successful live provider call is claimed.
